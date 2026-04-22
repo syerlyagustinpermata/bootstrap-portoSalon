@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="assets/css/bootstrap.min.css">
+</head>
+
+<body>
+    <!-- nav -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary p-3 mb-2 bg-danger-subtle text-danger-emphasis">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">IMMA SALON</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#layanan">Layanan</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#pricelist" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            Pricelist
+                        </a>
+                        <ul class="dropdown-menu p-3 mb-2 bg-danger-subtle text-danger-emphasis">
+                            <li><a class="dropdown-item" href="#pricelist">Hair Treatment</a></li>
+                            <li><a class="dropdown-item" href="#pricelist">Body Treatment</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#kontak">Kontak</a>
+                    </li>
+                </ul>
+
+            </div>
+        </div>
+    </nav>
+    <!-- end nav -->
+
+    <!-- HERO -->
+    <section id="home" class="min-vh-100 d-flex align-items-center p-3 mb-2 bg-danger-subtle">
+
+        <div class="container">
+            <div class="row align-items-center">
+
+                <!-- TEXT -->
+                <div class="col-md-6">
+                    <span class="badge bg-dark mb-3">Professional Beauty Studio</span>
+                    <h1 class="display-3 fw-bold">IMMA SALON</h1>
+                    <p class="lead text-muted">
+                        Salon profesional untuk perawatan rambut dan wajah dengan produk berkualitas.
+                    </p>
+
+                    <a href="#layanan" class="btn btn-dark btn-lg rounded-pill me-2">
+                        Lihat Layanan
+                    </a>
+
+                    <a href="#kontak" class="btn btn-outline-dark btn-lg rounded-pill">
+                        Booking Sekarang
+                    </a>
+                </div>
+
+                <!-- IMAGE -->
+                <div class="col-md-6 text-center">
+                    <img src="https://img.freepik.com/vektor-premium/ilustrasi-vektor-wajah-cantik-desain-logo-vektor-untuk-salon-kecantikan-atau-salon-rambut-atau-desain-kosmetik_501705-394.jpg"
+                        class="img-fluid rounded-4
+                    ter shadow" alt="Salon Image">
+                </div>
+
+            </div>
+        </div>
+
+    </section>
+    <!-- end hero -->
+
+    <!-- Layanan -->
+    <section id="layanan" class="py-5 bg-light">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Layanan</h2>
+                <p class="text-muted">Perawatan lengkap dari kepala sampai ujung kaki</p>
+            </div>
+
+            <div class="row g-4">
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm border-0 rounded-4">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Hair Treatment</h5>
+                            <h6 class="card-subtitle mb-2 text-muted">Perawatan Rambut</h6>
+                            <p class="card-text">
+                                Potong, smoothing, coloring, keratin, hair spa, dan lainnya.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm border-0 rounded-4">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Body Treatment</h5>
+                            <h6 class="card-subtitle mb-2 text-muted">Perawatan Tubuh</h6>
+                            <p class="card-text">
+                                Reflexsi, Body Massage, Body Spa, Body Scrub dan lainnya.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-6 col-lg-4">
+                    <div class="card h-100 shadow-sm border-0 rounded-4">
+                        <div class="card-body text-center">
+                            <h5 class="card-title">Other</h5>
+                            <h6 class="card-subtitle mb-2 text-muted">Lainnya</h6>
+                            <p class="card-text">
+                                Beauty Treatment, Nail Art, Eyelash Extensions,
+                                Eye brow, Infus Whitening, Infuse Immune
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- end layanan -->
+
+    <!-- pricelist -->
+    <section id="pricelist-preview" class="py-5">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Pricelist</h2>
+            </div>
+
+            <div class="row g-4">
+
+                <section id="pricelist" class="py-5 bg-light">
+                    <div class="container">
+
+                        <div class="row g-4 justify-content-center">
+
+                            <!-- CARD 1 -->
+                            <div class="col-12 col-md-4">
+                                <div class="card h-100 shadow border-0 rounded-4">
+                                        <img src="assets/img/pricelist salon_page-0001.jpg"
+                                            class="card-img-top img-fluid" alt="">
+                                    </a>
+                                    <div class="card-body text-center">
+                                        <h5 class="fw-bold">Body, Beauty, Nail Treatment</h5>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- CARD 2 -->
+                            <div class="col-12 col-md-4">
+                                <div class="card h-100 shadow border-0 rounded-4">
+                                        <img src="assets/img/pricelist salon_page-0002.jpg"
+                                            class="card-img-top img-fluid" alt="">
+                                    </a>
+                                    <div class="card-body text-center">
+                                        <h5 class="fw-bold">Body Treatment</h5>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- CARD 3 -->
+                            <div class="col-12 col-md-4">
+                                <div class="card h-100 shadow border-0 rounded-4">
+    
+                                        <img src="assets/img/pricelist salon_page-0003.jpg"
+                                            class="card-img-top img-fluid" alt="">
+                                    </a>
+                                    <div class="card-body text-center">
+                                        <h5 class="fw-bold">Eyelash Extensions, Infuse</h5>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- CARD 4 -->
+                            <div class="col-12 col-md-4">
+                                <div class="card h-100 shadow border-0 rounded-4">
+                                        <img src="assets/img/pricelist salon_page-0004.jpg"
+                                            class="card-img-top img-fluid" alt="">
+                                    </a>
+                                    <div class="card-body text-center">
+                                        <h5 class="fw-bold">Hair Treatment</h5>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- CARD 5 -->
+                            <div class="col-12 col-md-4">
+                                <div class="card h-100 shadow border-0 rounded-4">
+                
+                                        <img src="assets/img/pricelist salon_page-0005.jpg"
+                                            class="card-img-top img-fluid" alt="">
+                                    </a>
+                                    <div class="card-body text-center">
+                                        <h5 class="fw-bold">Hair Extensions</h5>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- KONTAK -->
+    <section id="kontak" class="py-5 bg-danger-subtle">
+        <div class="container">
+
+            <div class="text-center mb-5">
+                <h2 class="fw-bold">Kontak Kami</h2>
+                <p class="text-muted">Hubungi kami untuk booking atau info lebih lanjut</p>
+            </div>
+
+            <div class="row g-4">
+
+                <!-- INFO KONTAK -->
+                <div class="col-md-6">
+                    <div class="p-4 bg-white rounded-4 shadow-sm h-100">
+
+                        <h5 class="fw-bold mb-3">Informasi</h5>
+
+                        <p><strong>Alamat:</strong><br>
+                            Ngasem, Kempleng, Kec. Purwoasri, Kabupaten Kediri, Jawa Timur 64154
+                        </p>
+
+                        <p><strong>Jam Buka:</strong><br>
+                            09.00 - 17.00 WIB
+                        </p>
+
+                        <p><strong>WhatsApp:</strong><br>
+                            <a href="https://wa.me/6285736633223" class="text-decoration-none text-dark">
+                                0857-3663-3223
+                            </a>
+                        </p>
+
+                    </div>
+                </div>
+
+                <!-- SOSIAL MEDIA -->
+                <div class="col-md-6">
+                    <div class="p-4 bg-white rounded-4 shadow-sm h-100 text-center">
+
+                        <h5 class="fw-bold mb-4">Follow Kami</h5>
+
+                        <div class="d-flex flex-column gap-3">
+
+                            <a href="https://www.instagram.com/veeimma?igsh=dm5yeTYycDZtNzdn" class="btn btn-outline-dark rounded-pill">
+                                📸 Instagram
+                            </a>
+
+                            <a href="https://www.tiktok.com/@immavee?_r=1&_t=ZS-95iqhrG98XI" class="btn btn-outline-dark rounded-pill">
+                                🎵 TikTok
+                            </a>
+
+                            <a href="https://wa.me/6285736633223" class="btn btn-dark rounded-pill">
+                                💬 WhatsApp
+                            </a>
+
+                        </div>
+
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <!-- END KONTAK -->
+
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+
+            <h5 class="fw-bold">IMMA SALON</h5>
+            <p class="mb-2">Beauty & Care for Your Confidence ✨</p>
+
+            <small class="text-secondary">
+                © 2026 IMMA Salon. All rights reserved.
+            </small>
+
+        </div>
+    </footer>
+    <!-- END FOOTER -->
+
+</body>
+<script src="assets/js/bootstrap.bundle.min.js"></script>
+
+</html>
